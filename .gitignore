@@ -31,3 +31,13 @@ bin/make_release.sh
 test.nf
 nextNEOpi.nf.bak
 update.diff
+
+resources/
+*.license
+*.chck
+
+bin/hlahd.1.7.1
+bin/*.jar
+bin/hlahd.1.7.1.tar.gz
+bin/mixcr
+

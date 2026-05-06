@@ -1,0 +1,25 @@
+name: nextneopi-runner
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  # Core runtime
+  - openjdk>=17
+  - nextflow=22.10.0
+
+  # Workflow + utilities
+  - git
+  - wget
+  - curl
+
+  # Bioinformatics tools you requested
+  - bowtie2
+
+  # Visualization / DAG rendering
+  - graphviz
+
+  # General system tools (safe defaults)
+  - bash
+  - coreutils
+  - procps-ng
